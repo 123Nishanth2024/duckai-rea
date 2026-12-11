@@ -23,8 +23,6 @@ This API implements a subset of OpenAI request options. Unknown models return `4
 
 Use Linux with Node.js 22.22.2+, 24.15+, or 26+, Python 3.9 or later, and direct outbound HTTPS access to duck.ai. The Docker image uses Node.js 24.
 
-Set `REPOSITORY_URL` to your repository's Git URL before running the clone command below. If you already have a checkout, start from its root directory and skip the first two commands.
-
 ```bash
 git clone "https://github.com/123Nishanth2024/duckai-rea" duckai-rea
 cd duckai-rea
