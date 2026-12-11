@@ -1,0 +1,16 @@
+services:
+  duckai:
+    build: .
+    image: duckai-rea:latest
+    container_name: duckai-rea
+    ports:
+      - "127.0.0.1:${PORT:-8899}:${PORT:-8899}"
+    env_file:
+      - .env
+    environment:
+      HOST: 0.0.0.0
+    init: true
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data
+      - ./duck-main/output:/app/duck-main/output

@@ -1,0 +1,20 @@
+{
+  "name": "duckai-main",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenAI-compatible chat and image generation server backed by duck.ai",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "jsdom": "^31.0.1",
+    "undici": "^7.16.0"
+  },
+  "license": "MIT"
+}
