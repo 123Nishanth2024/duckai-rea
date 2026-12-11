@@ -26,7 +26,7 @@ Use Linux with Node.js 22.22.2+, 24.15+, or 26+, Python 3.9 or later, and direct
 Set `REPOSITORY_URL` to your repository's Git URL before running the clone command below. If you already have a checkout, start from its root directory and skip the first two commands.
 
 ```bash
-git clone "$REPOSITORY_URL" duckai-rea
+git clone "https://github.com/123Nishanth2024/duckai-rea" duckai-rea
 cd duckai-rea
 cp .env.example .env
 npm install
